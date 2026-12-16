@@ -1,0 +1,245 @@
+/* Component-specific styling; shared tokens are in styles/global.css. */
+
+.topbar {
+  min-width: 0;
+}
+
+.topbar .top-actions {
+  flex-shrink: 0;
+}
+
+.account-menu-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.top-avatar {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: #e9ddff;
+  color: #5b3bb5;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.top-avatar:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(80, 50, 140, 0.15);
+}
+
+.top-avatar:focus-visible {
+  outline: 2px solid #7955d9;
+  outline-offset: 3px;
+}
+
+.account-dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 290px;
+  max-width: calc(100vw - 32px);
+  max-height: min(75vh, 560px);
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid var(--border-color, #e8e8ef);
+  border-radius: 16px;
+  background: var(--card-bg, #ffffff);
+  color: var(--text-color, #252438);
+  box-shadow: 0 12px 36px rgba(25, 20, 55, 0.16);
+  z-index: 1000;
+}
+
+.account-dropdown-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 4px 12px;
+}
+
+.account-avatar-large {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e9ddff;
+  color: #5b3bb5;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.account-user-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.account-user-info strong {
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+
+.account-user-info > span {
+  overflow-wrap: anywhere;
+  color: var(--muted-color, #77768b);
+  font-size: 12px;
+}
+
+.account-dropdown-divider {
+  height: 1px;
+  margin: 6px 0;
+  background: var(--border-color, #e8e8ef);
+}
+
+.account-menu-item {
+  width: 100%;
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.account-menu-item:hover {
+  background: var(--hover-bg, #f5f3fb);
+}
+
+.account-menu-item:focus-visible {
+  outline: 2px solid #7955d9;
+  outline-offset: 2px;
+}
+
+.account-menu-arrow {
+  margin-left: auto;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.account-details-panel {
+  display: grid;
+  gap: 12px;
+  padding: 12px 10px;
+  overflow-wrap: anywhere;
+}
+
+.account-details-panel > div {
+  display: grid;
+  gap: 4px;
+}
+
+.account-details-panel span,
+.account-setting-row span {
+  color: var(--muted-color, #77768b);
+  font-size: 11px;
+}
+
+.account-details-panel strong {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Account Settings panel */
+
+.account-settings-panel {
+  display: grid;
+  gap: 14px;
+  padding: 12px 10px;
+}
+
+.account-setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.account-setting-row > div {
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.account-setting-row strong {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.account-setting-row span {
+  line-height: 1.4;
+}
+
+.account-setting-action,
+.account-setting-language {
+  flex-shrink: 0;
+  max-width: 112px;
+  padding: 7px 9px;
+  border: 1px solid var(--border-color, #e8e8ef);
+  border-radius: 8px;
+  background: var(--card-bg, #ffffff);
+  color: var(--text-color, #252438);
+  font: inherit;
+  font-size: 11px;
+}
+
+.account-setting-action {
+  cursor: pointer;
+}
+
+.account-setting-action:hover {
+  background: var(--hover-bg, #f5f3fb);
+}
+
+.account-setting-language {
+  min-width: 0;
+}
+
+.account-settings-note {
+  margin: 0;
+  color: var(--muted-color, #77768b);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* Destructive action */
+
+.delete-account-menu-item {
+  color: #c93434;
+}
+
+.delete-account-menu-item:hover {
+  background: rgba(220, 55, 55, 0.08);
+}
+
+.delete-account-menu-item:focus-visible {
+  outline: 2px solid #c93434;
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .account-dropdown {
+    right: -4px;
+    width: 270px;
+    max-width: calc(100vw - 24px);
+  }
+}

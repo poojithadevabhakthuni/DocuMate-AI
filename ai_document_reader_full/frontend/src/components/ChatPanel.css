@@ -1,0 +1,3 @@
+/* Chat widget-specific refinements; base chat styling is in styles/global.css. */
+.chat-panel { min-width: 0; }
+.chat-messages { overflow-wrap: anywhere; }

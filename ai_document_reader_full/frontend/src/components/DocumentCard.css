@@ -1,0 +1,3 @@
+/* Component-specific styling; shared tokens are in styles/global.css. */
+.document-card { min-width: 0; }
+.document-card-copy strong { overflow-wrap: anywhere; }

@@ -1,0 +1,3 @@
+/* Shared document text and result cards. */
+.text-panel, .info-card { min-width: 0; }
+.text-panel .panel-content { overflow-wrap: anywhere; }

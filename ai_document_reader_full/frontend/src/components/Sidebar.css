@@ -1,0 +1,177 @@
+/* Component-specific styling; shared tokens are in styles/global.css. */
+.sidebar { isolation: isolate; }
+.sidebar .nav-item { text-align: left; }
+
+.user-card {
+  position: relative;
+  display: block;
+}
+
+.sidebar-account-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 6px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sidebar-account-button:hover {
+  background: var(--hover-bg, rgba(120, 100, 160, 0.08));
+}
+
+.sidebar-account-button .avatar {
+  flex-shrink: 0;
+}
+
+.sidebar-account-button .user-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.sidebar-account-button .user-info strong,
+.sidebar-account-button .user-info small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.account-chevron {
+  margin-left: auto;
+}
+
+.sidebar-account-details {
+  display: grid;
+  gap: 12px;
+  padding: 14px 10px;
+  margin-bottom: 8px;
+  border: 1px solid var(--border-color, #e8e8ef);
+  border-radius: 12px;
+  background: var(--card-bg, #fff);
+  color: var(--text-color, #252438);
+}
+
+.sidebar-account-field {
+  display: grid;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+
+.sidebar-account-field span {
+  color: var(--muted-color, #77768b);
+  font-size: 11px;
+}
+
+.sidebar-account-field strong {
+  font-size: 12px;
+}
+
+.sidebar-logout-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  margin-top: 4px;
+  border: none;
+  border-radius: 8px;
+  background: #fff0f0;
+  color: #c93434;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.sidebar-logout-button:hover {
+  background: #ffe2e2;
+}
+
+.user-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-account-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 6px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sidebar-account-button:hover {
+  background: var(--hover-bg, rgba(120, 100, 160, 0.08));
+}
+
+.sidebar-account-button .avatar {
+  flex-shrink: 0;
+}
+
+.sidebar-account-button .user-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.sidebar-account-button .user-info strong,
+.sidebar-account-button .user-info small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.account-chevron {
+  margin-left: auto;
+}
+
+.sidebar-account-details {
+  display: grid;
+  gap: 12px;
+  padding: 14px 10px;
+  border: 1px solid var(--border-color, #e8e8ef);
+  border-radius: 12px;
+  background: var(--card-bg, #fff);
+  color: var(--text-color, #252438);
+}
+
+.sidebar-account-field {
+  display: grid;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+
+.sidebar-account-field span {
+  color: var(--muted-color, #77768b);
+  font-size: 11px;
+}
+
+.sidebar-account-field strong {
+  font-size: 12px;
+}
+
+.sidebar-logout-separate {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 11px 12px;
+  border: 1px solid rgba(205, 55, 55, 0.18);
+  border-radius: 9px;
+  background: rgba(220, 55, 55, 0.07);
+  color: #c93434;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.sidebar-logout-separate:hover {
+  background: rgba(220, 55, 55, 0.13);
+}
